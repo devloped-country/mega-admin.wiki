@@ -73,8 +73,8 @@
 * 승철
 * 소희
 * 찬현
-  * 진행
-  * 예정
+  * 진행 : Curriculum 1차 완성. PRG 패턴 적용
+  * 예정 : user Backend Curriculum 로직, user Frontend
 * 진우
   * 회원관리 페이지
     * 삭제기능 수정 => 자식 객체 데이터를 먼저 삭제해주고 부모 객체 데이터를 삭제하도록
